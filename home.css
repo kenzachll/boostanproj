@@ -4,10 +4,12 @@ html, body {
     padding: 0;
     overflow-x: hidden;
     font-family: Arial, sans-serif;
-    color: white;
+    
     
 }
-
+body{
+    background-color: #D6DFC7;
+}
 /* ---------------- HERO BACKGROUND WRAPPER ---------------- */
 
 .hero-wrapper {
@@ -223,6 +225,7 @@ html, body {
     font-weight:bold;
     line-height: 1.5;
     margin-top: 35px;
+    
     text-align: center;
 }
 
@@ -271,4 +274,85 @@ html, body {
 @keyframes bounce {
     0%, 100% { transform: translateY(0); }
     50% { transform: translateY(8px); }
+}
+/* our services*/
+/* FIXED TOP BAR */
+.top-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 65px;
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+
+/* H1 for Services */
+.services-title {
+    font-size: 42px;
+    color: black;
+    text-align: center;
+    margin-top: 120px;
+    margin-bottom: 70px;
+    font-weight: bold;
+}
+
+/* CENTER CARDS */
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+.service-icon {
+    width: 90px;          /* perfect balanced size */
+    height: 90px;
+    object-fit: contain;  /* keeps image proportions */
+    margin-bottom: 15px;
+}
+
+/* SERVICE CARD */
+.service-card {
+    width: 280px;
+    background: #2a6c13;
+    color: white;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s ease;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.service-card.expanded {
+    height: auto;
+}
+
+.extra-text {
+    display: none;
+    margin-top: 15px;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+/* READ MORE / REDUCE BUTTON */
+.read-btn {
+    margin-top: 15px;
+    padding: 8px 18px;
+    border: none;
+    border-radius: 20px;
+    background: #679f54;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+}
+
+.read-btn:hover {
+    background: #88bf72;
 }

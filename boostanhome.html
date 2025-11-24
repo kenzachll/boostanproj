@@ -71,7 +71,12 @@
 
 </div>
 
+ 
 
+    
+
+
+ </section>
     <!-- Hero Section -->
     <section class="hero">
         <h1 id="titre">
@@ -82,14 +87,57 @@
         <button class="cta">get started</button>
 
         
-        <a href="#next" class="down-arrow">
+        <a href="#next" class="down-arrow" onclick="scrollToSection('services')">
       <img src="down-arrow-233feb68f5f3a55da2bfaacbb656417e.png" alt="Down Arrow">
 </a>
 
     </section>
 
 </div>
+        <!-- SERVICES SECTION -->
+<section id="services" class="services-section">
 
+    <h1 class="services-title">Our Services</h1>
+
+    <div class="services-container">
+
+        <!-- CARD 1 -->
+        <div class="service-card">
+            <img src="greenhouse.svg" class="service-icon">
+            <h3>Our Smart Greenhouse Solutions</h3>
+            <div class="extra-text">
+                At Boostan, our team is dedicated to delivering advanced smart greenhouses designed to maximize agricultural productivity. By integrating intelligent systems and automation, we help farmers optimize their growing conditions and significantly increase their overall revenue.
+            </div>
+            <button class="read-btn" onclick="expandCard(this)">Read more</button>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="service-card">
+            <img src="recycling.webp" class="service-icon">
+            <h3>Sustainable & Efficient Farming</h3>
+            <div class="extra-text">
+                We place strong emphasis on sustainability and efficiency. Our solutions ensure responsible resource usage while maintaining high output. With greener practices and optimized operations, we support farmers in growing smarter and achieving better financial results.
+            </div>
+            <button class="read-btn" onclick="expandCard(this)">Read more</button>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="service-card">
+            <img src="plant.png" class="service-icon">
+            <h3>Climate-Smart & Tech-Driven Agriculture</h3>
+            <div class="extra-text">
+                Our core expertise lies in climate-smart agriculture and sustainable food production. We bridge the gap between farmers and modern technology, empowering them with innovative tools that enhance resilience, improve yields, and build a stronger agricultural future.
+            </div>
+            <button class="read-btn" onclick="expandCard(this)">Read more</button>
+            
+        </div>
+            
+    </div>
+    
+
+   
+    
+    
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
 <script src="script.js"></script>
