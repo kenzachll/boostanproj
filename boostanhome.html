@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boostan</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+<body>
+
+<div class="hero-wrapper">
+
+    <!-- Top Bar -->
+    <header class="top-bar">
+        
+        <div class="menu-btn" onclick="toggleMenu()">
+    <div class="line"></div>
+    <div class="line"></div>
+    <div class="line"></div>
+         </div>
+
+        <div class="logo">
+            <img src="boostan_logo.png" alt="Boostan Logo">
+            
+        </div>
+
+    </header>
+
+   <div id="dropdown-menu" class="dropdown">
+
+    <div class="dropdown-content">
+
+        <!-- LEFT SIDE -->
+        <div class="left-side">
+            
+
+            <ul>
+                <li>About us</li>
+                <li>our mission</li>
+                <li>our services</li>
+                <li>our partnership</li>
+            </ul>
+
+            <input type="text" placeholder="Search......." class="search-box">
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="right-side">
+           
+
+            <div class="socials">
+              
+                <p>follow us on:</p>
+                <br>
+                 <div class="icons">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-linkedin-in"></i>
+                </div>
+
+
+
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1 id="titre">
+            what if <span class="highlight">growing green</span> was easier than ever ?<br>
+            letting you grow more with less
+        </h1>
+
+        <button class="cta">get started</button>
+
+        
+        <a href="#next" class="down-arrow">
+      <img src="down-arrow-233feb68f5f3a55da2bfaacbb656417e.png" alt="Down Arrow">
+</a>
+
+    </section>
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="script.js"></script>
+<script>
+  // Wait until DOM is loaded
+  window.addEventListener("DOMContentLoaded", () => {
+    // Animate hero title
+    gsap.from(".hero h1", { duration: 1.5, y: -50, opacity: 0, ease: "power2.out" });
+    // Animate CTA button
+    gsap.from(".cta", { duration: 1, y: 50, opacity: 0, delay: 0.5, ease: "power2.out" });
+  });
+</script>
+
+
+
+</body>
+</html>
